@@ -21,8 +21,7 @@ merit.config file
  ### 5. [ALL] Metadata
    - number of test items to generate
    - language
-   - distribution strategy 
-     - dropdown list of available strategies. 
+   - distribution strategy - dropdown list of available strategies. 
         - "random": Randomly samples documents from the knowledge base (default).
         - "representative": Distributes inputs proportionally to represent the knowledge base structure.
         - "per_document": Generates a fixed number of inputs per document.
