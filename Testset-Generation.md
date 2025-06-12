@@ -1,7 +1,7 @@
 # Testset Generation
 - assumptions:
 1. user has built the LLM-powered application, with the data, API setup already complete. 
-2. they now have to create the testset that will be used to test the system. 
+2. they now have to create the Testset that will be used to test the system. This TestSet is a collection of Inputs and Reference Outputs. 
 
 
 merit.config file 
@@ -18,7 +18,14 @@ merit.config file
  ### 3. [ALL] examples and style guidance. 
  ### 4. [ALL] AI Client credentials (openai, claude, google)
    - [CODE] can create own AIAPIClient instance, and link custom API setup 
-
+ ### 5. [ALL] Metadata
+   - number of test items to generate
+   - language
+   - distribution strategy 
+     - dropdown list of available strategies. 
+        - "random": Randomly samples documents from the knowledge base (default).
+        - "representative": Distributes inputs proportionally to represent the knowledge base structure.
+        - "per_document": Generates a fixed number of inputs per document.
 ## for evaluation
  ### 1. [ALL*] System Client Credentials (CURL setup) 
    - Request and Response 
