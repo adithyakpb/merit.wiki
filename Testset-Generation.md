@@ -22,9 +22,9 @@ merit.config file
    - number of test items to generate
    - language
    - distribution strategy - dropdown list of available strategies. 
-        - "random": Randomly samples documents from the knowledge base (default).
-        - "representative": Distributes inputs proportionally to represent the knowledge base structure.
-        - "per_document": Generates a fixed number of inputs per document.
+      - "random": Randomly samples documents from the knowledge base (default).
+      - "representative": Distributes inputs proportionally to represent the knowledge base structure.
+      - "per_document": Generates a fixed number of inputs per document.
 ## for evaluation
  ### 1. [ALL*] System Client Credentials (CURL setup) 
    - Request and Response 
