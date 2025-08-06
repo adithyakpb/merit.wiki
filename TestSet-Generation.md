@@ -1,13 +1,7 @@
 # Testset Generation
-- Pre-Requisites:
+Pre-Requisites:
 1. User has built the LLM-powered application, with the data, API setup already complete. 
 2. they now have to create the TestSet that will be used to test the system. This TestSet is a collection of Inputs and Reference Outputs. 
-
-
-merit.config file 
-1. setup the parameters
-
-## Testset Generation
 
  ### 1. Knowledgebase
    - As mentioned in the pre-requisites, the Knowledgebase is a collection of documents that are chunked and preprocessed(CSV, JSON, MongoDB, vectorstore(documents, metadata, ids))
